@@ -5,7 +5,7 @@
 **Who it is for:**
 
 - **Small SaaS and micro-SaaS founders** who have just signed a customer who wants a DPA and do not have a legal team on call.
-- **Lean agencies** building sites and apps for clients, who process personal data on the client's behalf and need clean processor terms. This is the exact position most small web studios are in, including [VerySEOly](https://veryseoly.com), the web studio of the company that maintains this repo.
+- **Lean agencies** building sites and apps for clients, who process personal data on the client's behalf and need clean processor terms. This is the exact position most small web studios are in, including [Dacros](https://dacros.com) (formerly VerySEOly), the web studio of the company that maintains this repo.
 - **Anyone activating a newsletter, analytics, payments, or hosting stack** who now needs to name their sub-processors publicly and keep that list honest.
 
 Most DPA templates are written by lawyers for lawyers. These are written to be read by a founder who has ten minutes and a form to fill in, then handed to a lawyer for a final check. Every template is real, complete text, marked up with the clauses you actually have to fill in.
@@ -103,7 +103,7 @@ Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICE
 
 ## Maintainers and related work
 
-Written and maintained by [Jordan Gilbert](https://veryseoly.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) and published by [TicketWave HQ](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)), the UK company behind [VerySEOly](https://veryseoly.com), [JorTech](https://www.jortech.co.uk) and [Dacros](https://dacros.com), and used on its own sites. If you would rather have help putting a DPA in place, [Dacros](https://dacros.com) provides UK GDPR and DPIA support for businesses across the UK.
+Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) and published by [TicketWave HQ](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)), the UK company behind [Dacros](https://dacros.com) and [JorTech](https://www.jortech.co.uk), and used on its own sites. The company does not sell UK GDPR or DPIA support; for help with your own position, the ICO's [advice for small organisations](https://ico.org.uk/for-organisations/advice-for-small-organisations/) is the place to start.
 
 Related repositories:
 
