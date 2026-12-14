@@ -103,7 +103,7 @@ Released under [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICE
 
 ## Maintainers and related work
 
-Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) and published by [TicketWave HQ](https://ticketwavehq.com) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)), the UK company behind [Dacros](https://dacros.com) and [JorTech](https://www.jortech.co.uk), and used on its own sites. The company does not sell UK GDPR or DPIA support; for help with your own position, the ICO's [advice for small organisations](https://ico.org.uk/for-organisations/advice-for-small-organisations/) is the place to start.
+Written and maintained by [Jordan Gilbert](https://dacros.com/jordan) ([@eu-jordangilbert](https://github.com/eu-jordangilbert)) and published by [TicketWave HQ](https://dacros.com/about) ([@TicketWaveHQ](https://github.com/TicketWaveHQ)), the UK company behind [Dacros](https://dacros.com) and [JorTech](https://www.jortech.co.uk), and used on its own sites. The company does not sell UK GDPR or DPIA support; for help with your own position, the ICO's [advice for small organisations](https://ico.org.uk/for-organisations/advice-for-small-organisations/) is the place to start.
 
 Related repositories:
 
